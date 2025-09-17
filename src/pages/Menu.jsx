@@ -54,12 +54,52 @@ const pizzaList = [
     image:
       "https://images.unsplash.com/photo-1576458088443-04a19bb13da6?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D", // valid URL from Unsplash
   },
+
+  {
+    id: 7,
+    name: "Pizza 7",
+    description:
+      "A mix of vegetables and grains.",
+    price: 10,
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsENoh8FV3x0hmaVAlq3Moj_8SKUbpXypIMQ&s", // valid URL from Unsplash
+  },
+
+  {
+    id: 8,
+    name: "Pizza 8",
+    description:
+      "A mix of vegetables and grains.",
+    price: 10,
+    image:
+      "https://images.jdmagicbox.com/v2/comp/noida/n9/011pxx11.xx11.200321101207.l1n9/catalogue/pizzeria-noida-sector-10-noida-pizza-delivery-services-wkx326fl3l.jpg", // valid URL from Unsplash
+  },
+
+  {
+    id: 9,
+    name: "Pizza 9",
+    description:
+      "A mix of vegetables and grains.",
+    price: 10,
+    image:
+      "https://cdn.uengage.io/uploads/5/image-382327-1715855408.png", // valid URL from Unsplash
+  },
+
+  {
+    id: 10,
+    name: "Pizza 10",
+    description:
+      "A mix of vegetables and grains.",
+    price: 10,
+    image:
+      "https://cdn.uengage.io/uploads/5/image-679493-1715667032.png", // valid URL from Unsplash
+  },
 ];
 
 const Menu = () => {
   return (
-    <div className="min-h-screen bg-black p-6">
-      <h1 className="text-3xl font-bold text-center text-gray-100 mb-6 font-serif">
+    <div className="min-h-screen bg-white p-6">
+      <h1 className="text-3xl font-bold text-center text-red-700 mb-6 font-serif">
         <strong>
           <i>Our Menu</i>
         </strong>

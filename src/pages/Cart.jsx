@@ -17,7 +17,7 @@ const Cart = () => {
   return (
     <div className="relative flex flex-col items-center justify-center min-h-screen bg-[url('/pizza.png')] bg-cover bg-center p-6">
     
-      <div className="absolute inset-0 bg-black/50 backdrop-blur-sm opacity-0.8"></div>
+      <div className="absolute inset-0 bg-white backdrop-blur-sm opacity-0.8"></div>
 
       <div className="relative z-10 w-full max-w-lg bg-red-700 bg-opacity-95 p-6 rounded-2xl shadow-2xl border border-yellow-500">
      
@@ -34,7 +34,7 @@ const Cart = () => {
             </p>
             <button
               onClick={handleBrowseMenu}
-              className="mt-6 px-6 py-3 bg-red-600 text-white text-lg font-semibold rounded-lg shadow-md hover:bg-red-400 transition-all cursor-pointer"
+              className="mt-6 px-6 py-3 bg-red-600 text-white text-lg font-semibold rounded-lg shadow-md hover:bg-red-300 transition-all cursor-pointer"
             >
               Browse Menu
             </button>

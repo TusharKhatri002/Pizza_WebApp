@@ -3,14 +3,14 @@ const Home = () => {
   return (
     <div className="relative h-screen w-full">
       <div className="absolute inset-0 bg-[url('/landing.png')] bg-cover bg-center">
-        <div className="absolute inset-0 bg-black/50 backdrop-blur-sm"></div>
+        <div className="absolute inset-0 bg-white/100 backdrop-blur-sm"></div>
       </div>
 
-      <div className="relative z-10 flex flex-col justify-center items-center h-full text-white text-center px-6 gap-4">
+      <div className="relative z-10 flex flex-col justify-center items-center h-full text-red-700 text-center px-6 gap-4">
         <h1 className="text-6xl font-bold mb-4 font-poppins ">
           Welcome to LaPizzaria
         </h1>
-        <p className="text-2xl max-w-lg font-sans">
+        <p className="text-2xl text-black max-w-lg font-sans">
           <i>
             Enjoy the best handmade pizzas with fresh ingredients and delicious
             flavors.

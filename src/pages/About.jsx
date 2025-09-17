@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 const About = () => {
   return (
-    <div className="relative bg-black text-white">
+    <div className="relative bg-white text-black">
       {/* Parallax Background */}
       <div className="absolute inset-0 bg-[url('/pizza-bg.jpg')] bg-fixed bg-cover bg-center opacity-20"></div>
 
@@ -28,10 +28,10 @@ const About = () => {
             transition={{ duration: 0.8 }}
             className="w-full lg:w-1/2 text-center lg:text-left"
           >
-            <h2 className="text-5xl font-extrabold text-yellow-400 mb-6">
+            <h2 className="text-5xl font-extrabold text-black-700 mb-6">
               Our Story 🍕
             </h2>
-            <p className="text-lg text-gray-300 leading-relaxed mb-4">
+            <p className="text-lg text-black-700 leading-relaxed mb-4">
               Welcome to{" "}
               <span className="text-red-500 font-semibold">
                 <b>LaPizzaria</b>
@@ -39,12 +39,12 @@ const About = () => {
               ! What started as a small family passion has grown into a place
               where people come together to enjoy authentic, handcrafted pizzas.
             </p>
-            <p className="text-lg text-gray-300 leading-relaxed mb-4">
+            <p className="text-lg text-black-700 leading-relaxed mb-4">
               Our secret? Fresh ingredients, traditional techniques, and a whole
               lot of love. Every slice is made with dedication, bringing a taste
               of Italy to your table.
             </p>
-            <p className="text-lg text-gray-300 leading-relaxed">
+            <p className="text-lg text-black-700 leading-relaxed">
               Whether you're here for a classic Margherita or an adventurous new
               flavor, we welcome you to{" "}
               <b>
@@ -59,7 +59,7 @@ const About = () => {
 
         {/* Key Milestones Section */}
         <div className="mt-16">
-          <h3 className="text-3xl font-bold text-yellow-400 text-center">
+          <h3 className="text-3xl font-bold text-yellow-600 text-center">
             A Journey of Flavors 🍕🔥
           </h3>
           <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
@@ -70,7 +70,7 @@ const About = () => {
               className="bg-red-700 p-6 rounded-lg shadow-lg"
             >
               <h4 className="text-xl font-semibold text-red-300">1995</h4>
-              <p className="text-gray-300 mt-2">
+              <p className="text-white mt-2">
                 LaPizzaria was born in a small family kitchen 🍽️
               </p>
             </motion.div>
@@ -82,7 +82,7 @@ const About = () => {
               className="bg-red-700 p-6 rounded-lg shadow-lg"
             >
               <h4 className="text-xl font-semibold text-red-300">2010</h4>
-              <p className="text-gray-300 mt-2">
+              <p className="text-white mt-2">
                 We opened our first restaurant! 🎉
               </p>
             </motion.div>
@@ -93,8 +93,8 @@ const About = () => {
               transition={{ delay: 0.6 }}
               className="bg-red-700 p-6 rounded-lg shadow-lg"
             >
-              <h4 className="text-xl font-semibold text-red-300">2024</h4>
-              <p className="text-gray-300 mt-2">
+              <h4 className="text-xl font-semibold text-red-300">2025</h4>
+              <p className="text-white mt-2">
                 Now serving thousands of pizza lovers worldwide! 🌍
               </p>
             </motion.div>
